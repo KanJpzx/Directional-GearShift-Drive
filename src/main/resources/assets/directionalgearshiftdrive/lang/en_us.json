@@ -1,0 +1,18 @@
+{
+  "itemGroup.directionalgearshiftdrive.main": "Directional GearShift Drive",
+  "block.directionalgearshiftdrive.steering_gearbox": "Steering Gearbox",
+  "item.directionalgearshiftdrive.incomplete_steering_gearbox": "Incomplete Steering Gearbox",
+
+  "gui.directionalgearshiftdrive.steering_gearbox.forward": "Forward",
+  "gui.directionalgearshiftdrive.steering_gearbox.backward": "Backward",
+  "gui.directionalgearshiftdrive.steering_gearbox.left": "Left",
+  "gui.directionalgearshiftdrive.steering_gearbox.right": "Right",
+  "gui.directionalgearshiftdrive.steering_gearbox.invert_drive": "Flip W/S",
+  "gui.directionalgearshiftdrive.steering_gearbox.invert_steering": "Flip A/D",
+  "gui.directionalgearshiftdrive.steering_gearbox.stress": "%s SU",
+
+  "directionalgearshiftdrive.configuration.title": "Directional GearShift Drive Configs",
+  "directionalgearshiftdrive.configuration.movingTurnInnerTrack": "Inner Track Speed When Turning",
+  "directionalgearshiftdrive.configuration.pivotSpeed": "Pivot Speed",
+  "directionalgearshiftdrive.configuration.stress": "Stress (SU)"
+}

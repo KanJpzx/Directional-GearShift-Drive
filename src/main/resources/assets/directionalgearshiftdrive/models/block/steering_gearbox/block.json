@@ -1,0 +1,59 @@
+{
+	"credit": "Model by KanJpz (Blockbench). Shafts on the input/output faces are drawn spinning by SteeringGearboxRenderer.",
+	"parent": "block/block",
+	"textures": {
+		"particle": "create:block/brass_casing",
+		"casing": "create:block/brass_casing",
+		"core": "create:block/brass_gearbox",
+		"plate": "create:block/brass_block"
+	},
+	"elements": [
+		{
+			"name": "bottom",
+			"from": [0, 0, 0],
+			"to": [16, 2, 16],
+			"faces": {
+				"north": {"uv": [0, 14, 16, 16], "texture": "#casing"},
+				"east": {"uv": [0, 14, 16, 16], "texture": "#casing"},
+				"south": {"uv": [0, 14, 16, 16], "texture": "#casing"},
+				"west": {"uv": [0, 14, 16, 16], "texture": "#casing"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#casing"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#casing", "cullface": "down"}
+			}
+		},
+		{
+			"name": "top",
+			"from": [0, 14, 0],
+			"to": [16, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 2], "texture": "#casing"},
+				"east": {"uv": [0, 0, 16, 2], "texture": "#casing"},
+				"south": {"uv": [0, 0, 16, 2], "texture": "#casing"},
+				"west": {"uv": [0, 0, 16, 2], "texture": "#casing"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#casing", "cullface": "up"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#casing"}
+			}
+		},
+		{
+			"name": "core",
+			"from": [1, 2, 1],
+			"to": [15, 14, 15],
+			"faces": {
+				"north": {"uv": [1, 2, 15, 14], "texture": "#core"},
+				"east": {"uv": [1, 2, 15, 14], "texture": "#core"},
+				"south": {"uv": [1, 2, 15, 14], "texture": "#core"},
+				"west": {"uv": [1, 2, 15, 14], "texture": "#core"}
+			}
+		},
+		{
+			"name": "front_plate",
+			"from": [5, 2, 14],
+			"to": [11, 14, 16],
+			"faces": {
+				"east": {"uv": [0, 2, 2, 14], "texture": "#plate"},
+				"south": {"uv": [5, 2, 11, 14], "texture": "#plate"},
+				"west": {"uv": [14, 2, 16, 14], "texture": "#plate"}
+			}
+		}
+	]
+}

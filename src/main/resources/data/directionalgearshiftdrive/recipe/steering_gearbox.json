@@ -1,0 +1,65 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": { "item": "create:brass_casing" },
+  "loops": 1,
+  "results": [ { "id": "directionalgearshiftdrive:steering_gearbox" } ],
+  "sequence": [
+    {
+      "type": "create:cutting",
+      "processing_time": 100,
+      "ingredients": [
+        { "item": "directionalgearshiftdrive:incomplete_steering_gearbox" }
+      ],
+      "results": [ { "id": "directionalgearshiftdrive:incomplete_steering_gearbox" } ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        { "item": "directionalgearshiftdrive:incomplete_steering_gearbox" },
+        { "item": "create:precision_mechanism" }
+      ],
+      "results": [ { "id": "directionalgearshiftdrive:incomplete_steering_gearbox" } ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        { "item": "directionalgearshiftdrive:incomplete_steering_gearbox" },
+        { "item": "create:cogwheel" }
+      ],
+      "results": [ { "id": "directionalgearshiftdrive:incomplete_steering_gearbox" } ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        { "item": "directionalgearshiftdrive:incomplete_steering_gearbox" },
+        { "item": "create:large_cogwheel" }
+      ],
+      "results": [ { "id": "directionalgearshiftdrive:incomplete_steering_gearbox" } ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        { "item": "directionalgearshiftdrive:incomplete_steering_gearbox" },
+        { "item": "create:transmitter" }
+      ],
+      "results": [ { "id": "directionalgearshiftdrive:incomplete_steering_gearbox" } ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        { "item": "directionalgearshiftdrive:incomplete_steering_gearbox" },
+        { "item": "create:transmitter" }
+      ],
+      "results": [ { "id": "directionalgearshiftdrive:incomplete_steering_gearbox" } ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        { "item": "directionalgearshiftdrive:incomplete_steering_gearbox" },
+        { "item": "create:brass_sheet" }
+      ],
+      "results": [ { "id": "directionalgearshiftdrive:incomplete_steering_gearbox" } ]
+    }
+  ],
+  "transitional_item": { "id": "directionalgearshiftdrive:incomplete_steering_gearbox" }
+}

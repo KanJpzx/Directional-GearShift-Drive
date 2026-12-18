@@ -1,0 +1,9 @@
+{
+  "__comment": "Model is authored with the shaft (input) side facing north, so it is turned 180 degrees: the block's FRONT is where the plate is, the input is at the BACK.",
+  "variants": {
+    "facing=north": { "model": "directionalgearshiftdrive:block/steering_gearbox/block", "y": 180 },
+    "facing=east":  { "model": "directionalgearshiftdrive:block/steering_gearbox/block", "y": 270 },
+    "facing=south": { "model": "directionalgearshiftdrive:block/steering_gearbox/block" },
+    "facing=west":  { "model": "directionalgearshiftdrive:block/steering_gearbox/block", "y": 90 }
+  }
+}
